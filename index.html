@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Seniors Helper</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">Seniors Helper</div>
+        <ul class="nav-links">
+            <li><a href="#">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#intake-form">Intake & Agreement</a></li>
+        </ul>
+    </nav>
+
+    <main class="container">
+        <!-- Hero Card -->
+        <section class="hero-card">
+            <h1>Seniors Helper</h1>
+            <p class="subtitle">Trustworthy. Reliable. References available upon request.</p>
+            
+            <div class="pricing-pill">
+                $25 for 1 hour / $40 for 2 hours
+            </div>
+
+            <a href="tel:4374843573" class="cta-button">Call 647-785-1274</a>
+        </section>
+
+        <!-- About Me Section -->
+        <section id="about" class="about-section">
+            <div class="about-content">
+                <h2>About Me</h2>
+                <p class="about-lead">Providing compassionate, dependable, and personalized non-medical care backed by over 16 years of hands-on experience.</p>
+                <p>Welcome to Seniors Helper. I understand that maintaining independence while ensuring safety and comfort at home can be challenging for seniors and their families. With over 16 years of experience in senior care, I am dedicated to stepping in as a highly knowledgeable, patient, and trustworthy extra pair of hands.</p>
+                <p>Every individual has unique needs, and my extensive background allows me to deliver respectful, specialized care tailored specifically to those requirements, bringing true peace of mind to your family.</p>
+                
+                <!-- Trust Badges -->
+                <div class="trust-badges">
+                    <div class="badge">✔️ 16+ Years Experience</div>
+                    <div class="badge">✔️ References Available</div>
+                    <div class="badge">✔️ Locally Trusted</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- NEW: Services Offered Section -->
+        <section id="services" class="services-section">
+            <h2>Our Support Services</h2>
+            <p class="services-subtitle">Assisting with daily routines to make life safer, easier, and more comfortable.</p>
+            
+            <div class="services-grid">
+                <!-- Service 1: Hospital Visits -->
+                <div class="service-card">
+                    <div class="service-icon">🏥</div>
+                    <h3>Hospital & Doctor Visits</h3>
+                    <p>Safe transportation and reliable accompaniment to hospital visits, medical checkups, and clinical appointments. I stay by their side to provide comfort and support throughout the outing.</p>
+                </div>
+
+                <!-- Service 2: Companionship -->
+                <div class="service-card">
+                    <div class="service-icon">❤️</div>
+                    <h3>Companionship & Errands</h3>
+                    <p>Dedicated social interaction, shared conversations, mental stimulation, and assistance with grocery shopping, pharmacy pickups, or community outings.</p>
+                </div>
+
+                <!-- Service 3: Housekeeping -->
+                <div class="service-card">
+                    <div class="service-icon">🧹</div>
+                    <h3>Light Housekeeping & Meals</h3>
+                    <p>Maintaining a tidy, safe living environment through light dusting, keeping walkways clear, and preparing fresh, nutritious meals according to dietary preferences.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Client Intake & Agreement Form Section -->
+        <section id="intake-form" class="contact-section">
+            <h2>Client Intake & Care Agreement</h2>
+            <p>Please complete this form to initiate services. All information is kept strictly confidential.</p>
+            
+            <form class="contact-form" action="https://formspree.io/f/maqggkdy" method="POST">
+                <!-- 1. Contact Information -->
+                <fieldset class="form-block">
+                    <legend>1. Contact Information</legend>
+                    <div class="form-group">
+                        <label for="client-name">Primary Contact Name (Family Member/Guarantor)</label>
+                        <input type="text" id="client-name" required placeholder="John Doe">
+                    </div>
+
+                    <!-- New: Client Addrees Field  -->
+                   <fieldset class="form-block">
+    <legend>1. Contact Information</legend>
+    
+    <div class="form-group">
+        <label for="client-name">Primary Contact Name (Family Member/Guarantor)</label>
+        <input type="text" id="client-name" name="Primary_Contact_Name" required placeholder="John Doe">
+    </div>
+
+    <div class="form-group">
+        <label for="client-address">Service Address (Street, City, Postal Code)</label>
+        <input type="text" id="client-address" name="Service_Address" required placeholder="123 Main St, Toronto, ON">
+    </div>
+
+    <div class="form-group">
+        <label for="senior-name">Senior's Name (Care Recipient)</label>
+        <input type="text" id="senior-name" name="Senior_Name" required placeholder="Jane Doe">
+    </div>
+
+    <div class="form-group">
+        <label for="client-phone">Phone Number</label>
+        <input type="tel" id="client-phone" name="Phone_Number" required placeholder="647-785-1274">
+    </div>
+
+    <div class="form-group">
+        <label for="client-email">Email Address</label>
+        <input type="email" id="client-email" name="_replyto" required placeholder="john@example.com">
+    </div>
+</fieldset>
+
+
+                <!-- ... (Rest ofthe form fieldsets stays the same way) ...-->
+
+                <!-- 2. Care Requirements -->
+                <fieldset class="form-block">
+                    <legend>2. Care Requirements</legend>
+                    <div class="form-group">
+                        <label for="care-details">Please describe any specific health conditions, mobility restrictions, or daily assistance needs:</label>
+                        <textarea id="care-details" rows="4" placeholder="e.g., Assistance with meal prep, companionship, hospital visits..."></textarea>
+                    </div>
+                </fieldset>
+
+                <!-- 3. Service Agreement -->
+                <fieldset class="form-block">
+                    <legend>3. Service Agreement & Terms</legend>
+                    <div class="terms-box">
+                        <h3>Terms of Service & Liability Waiver</h3>
+                        <p><strong>1. Services Provided:</strong> Seniors Helper provides non-medical home care, companionship, hospital visit accompaniment, and general support services as agreed upon by both parties.</p>
+                        <p><strong>2. Fees and Payment:</strong> Rates are set at $25 for 1 hour or $40 for 2 hours. Payments are due upon receipt of services unless an invoice schedule is otherwise established.</p>
+                        <p><strong>3. Cancellation Policy:</strong> Please provide at least 24 hours' notice for cancellations. Failure to do so may result in a cancellation fee equal to 1 hour of service.</p>
+                        <p><strong>4. Liability Statement:</strong> Seniors Helper functions strictly in a non-medical capacity. The client and guarantor agree to hold harmless Seniors Helper for any medical emergencies or incidents beyond reasonable care control.</p>
+                    </div>
+                    <div class="checkbox-group">
+                        <input type="checkbox" id="agree-terms" required>
+                        <label for="agree-terms">I have read, understood, and accept the Terms of Service and Liability Waiver outlined above.</label>
+                    </div>
+                </fieldset>
+
+                <!-- 4. Signature -->
+                <fieldset class="form-block">
+                    <legend>4. Digital Authorization</legend>
+                    <div class="form-group">
+                        <label for="signature">Digital Signature (Type Full Name)</label>
+                        <input type="text" id="signature" class="sig-input" required placeholder="John Doe">
+                        <small class="form-help">Typing your name acts as a legally binding electronic signature.</small>
+                    </div>
+                    <div class="form-group">
+                        <label for="sig-date">Date</label>
+                        <input type="date" id="sig-date" required>
+                    </div>
+                </fieldset>
+
+                <button type="submit" class="submit-button">Submit Agreement & Request Care</button>
+            </form>
+        </section>
+    </main>
+
+</body>
+</html>
