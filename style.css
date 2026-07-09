@@ -454,4 +454,28 @@ input[type="date"] {
         padding: 30px 15px;
         border-radius: 20px;
     }
+}/* Mobile Fix for Navigation Bar */
+@media (max-width: 768px) {
+    /* Target the container holding your logo and links */
+    nav, .nav-container, header { 
+        flex-direction: column !important;
+        text-align: center !important;
+        padding: 10px !important;
+    }
+
+    /* Target your links list */
+    nav ul, .nav-links {
+        display: flex !important;
+        flex-wrap: wrap !important;
+        justify-content: center !important;
+        padding: 0 !important;
+        margin-top: 10px !important;
+        gap: 15px !important; /* Space between links */
+    }
+
+    /* Make sure individual links don't crowd together */
+    nav a, .nav-links a {
+        font-size: 14px !important;
+    }
 }
+
